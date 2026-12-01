@@ -1,2 +1,1 @@
-# ManualClearanceCode
-ManualClearance
+# EcommercePlatform

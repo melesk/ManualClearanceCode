@@ -1,0 +1,50 @@
+# Build Folders
+bin/
+obj/
+
+# Visual Studio Files
+.vs/
+*.sln
+*.user
+*.suo
+
+# Rider Files
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# User Secrets
+secrets.json
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+
+# Npgsql Files (if using PostgreSQL)
+*.pg_dump
+
+# Publish Output
+publish/
+
+# Temporary Files
+tmp/
+*.tmp
+
+# Node.js
+node_modules/
+
+# JetBrains Rider
+.idea/
+
+# Other Files
+*.db
+*.bak
+*.pdb
+*.mdb
+
+#secrets
+secrets.json

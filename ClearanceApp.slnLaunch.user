@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ClearanceApp.API\\ClearanceApp.API.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "IIS Express"
+      },
+      {
+        "Path": "ClearanceApp.UI\\ClearanceApp.UI.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "IIS Express"
+      }
+    ]
+  }
+]
